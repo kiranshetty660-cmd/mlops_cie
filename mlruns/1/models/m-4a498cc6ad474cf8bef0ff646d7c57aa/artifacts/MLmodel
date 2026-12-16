@@ -1,0 +1,24 @@
+artifact_path: file:C:/Users/AIML-LAB1-27/Desktop/MLflow_Regression_Project/mlruns/1/models/m-4a498cc6ad474cf8bef0ff646d7c57aa/artifacts
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.skops
+    predict_fn: predict
+    python_version: 3.14.7
+  sklearn:
+    code: null
+    pickled_model: model.skops
+    serialization_format: skops
+    sklearn_version: 1.10.0
+    skops_trusted_types:
+    - sklearn.tree._tree.Tree
+mlflow_version: 3.18.1
+model_id: m-4a498cc6ad474cf8bef0ff646d7c57aa
+model_size_bytes: 89123
+model_uuid: m-4a498cc6ad474cf8bef0ff646d7c57aa
+prompts: null
+run_id: 220a185a82fc481c88254526d88c5e66
+utc_time_created: '2026-12-16 02:50:49.173987'
